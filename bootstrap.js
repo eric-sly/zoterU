@@ -16,7 +16,10 @@ async function startup({ id, version, rootURI }, reason) {
 		["content", "zoteru", rootURI],
 	]);
 
-	Services.scriptloader.loadSubScript(rootURI + "bridge.js");
+	Services.scriptloader.loadSubScriptWithOptions(rootURI + "bridge.js", {
+		target: globalThis,
+		allowUnsafeURL: true
+	});
 	ZoteroMinerU.init({ id, version, rootURI });
 	ZoteroMinerU.start();
 	try {

@@ -356,11 +356,9 @@ var ZoteroMineruPreferences = {
 	}
 };
 
-if (typeof window !== "undefined") {
-	window.ZoteroMineruPreferences = ZoteroMineruPreferences;
-	window.addEventListener("DOMContentLoaded", () => {
-		if (document.getElementById("zoteru-prefpane")) {
-			ZoteroMineruPreferences.init();
-		}
-	}, { once: true });
-}
+// Zotero inserts the pane after loading this script, then dispatches a non-bubbling load event.
+document.addEventListener("load", function onPaneLoad(event) {
+	if (event.target.id !== "zoteru-prefpane") return;
+	document.removeEventListener("load", onPaneLoad, true);
+	ZoteroMineruPreferences.init();
+}, true);

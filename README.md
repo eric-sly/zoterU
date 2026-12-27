@@ -6,7 +6,7 @@
 
 ## English
 
-A Zotero 9/10 plugin that integrates [MinerU](https://mineru.net) PDF parsing into your Zotero workflow, with a built-in MCP server for AI agent automation. Compatible with both Zotero 9 and Zotero 10.
+A Zotero 9/10/11 plugin that integrates [MinerU](https://mineru.net) PDF parsing into your Zotero workflow, with a built-in MCP server for AI agent automation.
 
 ### What It Does
 
@@ -17,7 +17,7 @@ A Zotero 9/10 plugin that integrates [MinerU](https://mineru.net) PDF parsing in
 
 ### Install
 
-1. Download `zoterU-3.0.0.xpi` from [Releases](https://github.com/eric-sly/zoterU/releases)
+1. Download `zoterU-3.0.1.xpi` from [Releases](https://github.com/eric-sly/zoterU/releases)
 2. Zotero → Tools → Add-ons → ⚙️ → Install Add-on From File
 3. Restart Zotero
 4. Confirm `zoterU` appears in Zotero preferences
@@ -26,6 +26,7 @@ A Zotero 9/10 plugin that integrates [MinerU](https://mineru.net) PDF parsing in
 
 | Version | Highlights |
 |---------|-----------|
+| v3.0.1 | Zotero 11 compatibility, including menu window selection and preference pane loading |
 | v3.0.0 | Knowledge base push & delete sync removed — zoterU is now a standalone MinerU parsing + Markdown attachment plugin |
 | v2.0.2 | Maintenance release |
 | v2.0.1 | Zotero 10 WebIDL globals fix (`fetch`/`AbortController`/`Headers`/`TextEncoder` resolved via main-window realm fallback; MinerU upload/download/request hardened) |
@@ -171,7 +172,7 @@ MIT — see [LICENSE](LICENSE).
 
 ## 简体中文
 
-一个 Zotero 9/10 插件，将 [MinerU](https://mineru.net) PDF 解析集成到 Zotero 工作流中，内置 MCP 服务器供 AI Agent 调用。同时兼容 Zotero 9 与 Zotero 10。
+一个 Zotero 9/10/11 插件，将 [MinerU](https://mineru.net) PDF 解析集成到 Zotero 工作流中，内置 MCP 服务器供 AI Agent 调用。
 
 ### 功能
 
@@ -182,7 +183,7 @@ MIT — see [LICENSE](LICENSE).
 
 ### 安装
 
-1. 从 [Releases](https://github.com/eric-sly/zoterU/releases) 下载 `zoterU-3.0.0.xpi`
+1. 从 [Releases](https://github.com/eric-sly/zoterU/releases) 下载 `zoterU-3.0.1.xpi`
 2. Zotero → 工具 → 插件 → ⚙️ → 从文件安装
 3. 重启 Zotero
 4. 确认设置中显示 `zoterU`
@@ -191,6 +192,7 @@ MIT — see [LICENSE](LICENSE).
 
 | 版本 | 要点 |
 |------|------|
+| v3.0.1 | 适配 Zotero 11，修复多窗口菜单定位并调整设置页加载方式 |
 | v3.0.0 | 移除知识库推送与删除同步——zoterU 回归独立的 MinerU 解析 + Markdown 挂载插件 |
 | v2.0.2 | 维护版本 |
 | v2.0.1 | Zotero 10 WebIDL 全局修复（`fetch`/`AbortController`/`Headers`/`TextEncoder` 经主窗口 realm 兜底；MinerU 上传/下载/请求一并加固） |

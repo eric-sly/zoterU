@@ -3,6 +3,16 @@
 		"zoteru@github.io": {
 			"updates": [
 				{
+					"version": "3.0.1",
+					"update_link": "https://github.com/eric-sly/zoterU/releases/download/v3.0.1/zoterU-3.0.1.xpi",
+					"applications": {
+						"zotero": {
+							"strict_min_version": "9.0",
+							"strict_max_version": "11.*"
+						}
+					}
+				},
+				{
 					"version": "3.0.0",
 					"update_link": "https://github.com/eric-sly/zoterU/releases/download/v3.0.0/zoterU-3.0.0.xpi",
 					"applications": {

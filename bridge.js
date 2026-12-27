@@ -430,7 +430,7 @@ var ZoteroMinerU = {
 							}
 						},
 						onCommand: (_event, context) => {
-							let window = context?.menuElem?.ownerGlobal || Zotero.getMainWindows?.()?.[0] || null;
+							let window = context?.menuElem?.ownerDocument?.defaultView || Zotero.getMainWindow?.() || null;
 							let items = Array.isArray(context?.items) ? context.items : [];
 							this.openPDFFromItems(items, window).catch((e) => {
 								this.log(`Open file command failed: ${e?.message || e}`);
@@ -459,8 +459,8 @@ var ZoteroMinerU = {
 								}
 							},
 							onCommand: (_event, context) => {
-								let window = context?.menuElem?.ownerGlobal || Zotero.getMainWindows?.()?.[0] || null;
-								let selectedItems = Array.isArray(context?.items) ? context.items : null;
+								let window = context?.menuElem?.ownerDocument?.defaultView || Zotero.getMainWindow?.() || null;
+								let selectedItems = Array.isArray(context?.items) ? context.items : [];
 								definition.run({ window, selectedItems });
 							}
 						}))
